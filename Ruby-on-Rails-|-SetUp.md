@@ -8,4 +8,11 @@
 * ruby dk.rb install
 * gem install rdiscount --platform=ruby
 
-3| 
+3| Create Rails App
+rails new famages
+
+4| Start Rails Server
+note: move into the rails project and type
+rails server
+
+5| 
