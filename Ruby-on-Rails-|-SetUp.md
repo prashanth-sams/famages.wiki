@@ -22,4 +22,4 @@
 
 > gem install rake -v '10.4.2'
 
-bundle install
+6| bundle install
