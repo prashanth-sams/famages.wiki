@@ -22,4 +22,8 @@
 
 > gem install rake -v '10.4.2'
 
+> gem install debug_inspector -v '0.0.2'
+
+> gem install binding_of_caller -v '0.7.2'
+
 6| bundle install
