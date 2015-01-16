@@ -9,10 +9,10 @@
 * gem install rdiscount --platform=ruby
 
 3| Create Rails App
-rails new famages
+`rails new famages`
 
 4| Start Rails Server
 note: move into the rails project and type
-rails server
+`rails server`
 
 5| 
