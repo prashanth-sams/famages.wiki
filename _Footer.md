@@ -1,0 +1,1 @@
+This file is advised for Windows 7
