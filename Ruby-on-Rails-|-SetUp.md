@@ -17,6 +17,8 @@
 **Note:** move into the rails project and type
 `rails server`
 
+> gem install bundler
+
 > gem install tzinfo-data
 
 > gem install rake -v '10.4.2'
@@ -26,5 +28,11 @@
 > gem install binding_of_caller -v '0.7.2'
 
 > gem install turbolinks
+
+> gem install sqlite3
+
+> gem install nokogiri
+
+> gem install 
 
 6| bundle install
